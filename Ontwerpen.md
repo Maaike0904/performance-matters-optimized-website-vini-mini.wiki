@@ -7,3 +7,5 @@ https://miro.com/app/board/uXjVMSJ0hkY=/
 <img width="515" alt="Screenshot 2023-04-24 at 10 51 14" src="https://user-images.githubusercontent.com/112861555/233947285-946285f7-4d23-4070-8476-57767baac246.png">
 
 ### Figma🎨
+
+<img width="839" alt="Screenshot 2023-04-24 at 11 53 47" src="https://user-images.githubusercontent.com/112861555/233963250-49f232ca-c347-4313-be6b-0e02c73ed95f.png">
