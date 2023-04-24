@@ -1,4 +1,4 @@
-We hebben de ['Hello world' demo](https://medium.com/@mohammedijas/hello-world-in-node-js-b333275ddc89) uit de readme van sprint 7 (connect-your-tribe-profile-card) om ons bestand opnieuw op te zetten met Node. 
+We hebben de ['Hello world' demo](https://medium.com/@mohammedijas/hello-world-in-node-js-b333275ddc89) uit de readme van sprint 7 (connect-your-tribe-profile-card) gebruikt om ons bestand opnieuw op te zetten met Node. 
 
 1e probleem:
 App is not defined.
