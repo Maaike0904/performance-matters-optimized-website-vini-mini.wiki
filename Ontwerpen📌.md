@@ -1,4 +1,4 @@
-# 𝕆𝕟𝕥𝕨𝕖𝕣𝕡𝕖𝕟📌
+# 𝕆𝕟𝕥𝕨𝕖𝕣𝕡𝕖𝕟
 
 https://miro.com/app/board/uXjVMSJ0hkY=/
 
