@@ -26,5 +26,9 @@ Na de presentatie hebben we de instructies samen gelezen en alle belangrijke inf
 
 <img width="500" alt="" src="https://user-images.githubusercontent.com/112861144/232462442-eda82a0b-7865-42e3-b8cc-15f209004d56.jpeg">
 
+### ℙ𝕖𝕣𝕗𝕠𝕣𝕞𝕒𝕟𝕔𝕖🚀
 
+In deze Sprint gaan we ook richten op de performance van websites. Om de performance te verbeteren kun je verschillende performance technieken toepassen. Voor deze opdracht hebben we een aantal Frontend Performance optimalisaties toegepast ([Frontend Performance Checklist van Smashing Magazine](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/)).
+
+<img width="800" alt="Screenshot 2023-04-24 at 13 06 01" src="https://user-images.githubusercontent.com/112861555/233978919-acd25667-d59d-4728-b847-62c6476b2445.png">
 
