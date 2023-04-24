@@ -10,8 +10,13 @@ Ivar heeft een [issue](https://github.com/Maaike0904/performance-matters-optimiz
 <img width="728" alt="Scherm­afbeelding 2023-04-24 om 11 49 12" src="https://user-images.githubusercontent.com/112861144/233962452-5b467b1d-7ae5-43bb-830e-325b9ce31622.png">
 Dit wijst erop dat de module package nog niet goed is geinstalleerd.
 
+
 We zijn op internet verder gaan zoeken en we kwamen een [artikel](https://www.npmjs.com/package/express) tegen die ons goed kon helpen. We zijn `npm install express` opnieuw gaan typen in de terminal, toen was het probleem opgelost en konden we met `npm start` de port openen.
 
 Fouad had ook nog een goede [issue](https://github.com/Maaike0904/performance-matters-optimized-website/issues/2) voor ons probleem. Dit hebben we toegepast ("main": "app.js" veranderen naar "main": "index.js").
+
+## Pagina's
+We hebben een **views map** aangemaakt met daarin een _index.ejs_ bestand en een **partials map**. In deze partials map zit een _foot.ejs_ (voor de footer) en een _head.ejs_ (voor de header).
+<img width="168" alt="Scherm­afbeelding 2023-04-24 om 12 06 56" src="https://user-images.githubusercontent.com/112861144/233966412-d92f7538-85c9-40c3-bc28-7b0a054edb31.png">
 
 
