@@ -1,5 +1,16 @@
 # 𝔸𝕟𝕒𝕝𝕪𝕤𝕖𝕣𝕖𝕟
 
+Tot nu toe hebben we voornamelijk alleen gewerkt aan server-side code, API's en client-side scripting. In sprint 10 gaan we samen in teams werken zodat we taken kunnen verdelen en grote(re) opdrachten in minder tijd kunnen realiseren. Maaike en ik hebben besloten om samen in één repository te werken voor onze opdrachtgever Vini Mini. 
+
+Onze User stories:
+* [ #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven](https://github.com/fdnd-agency/vini-mini/issues/12)
+* [ #20 Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen.](https://github.com/fdnd-agency/vini-mini/issues/20)
+* [ #3 Als ouder wil ik een vragenlijst kunnen invullen, om advies te krijgen over welke product en stappenplan mijn kind kan volgen](https://github.com/fdnd-agency/vini-mini/issues/3)
+
+
+
+<img width="400" alt="Screenshot 2023-04-17 at 12 48 53" src="https://user-images.githubusercontent.com/112861555/232463188-5a7ca3f8-9466-447d-b3e0-0049964005a2.png">
+
 
 ![WhatsApp Image 2023-04-17 at 12 37 02 ](https://user-images.githubusercontent.com/112861144/232462114-a28bf505-bcc0-4768-9ac1-767794498b6e.jpeg)
 
@@ -10,6 +21,4 @@
 ![WhatsApp Image 2023-04-17 at 12 37 03](https://user-images.githubusercontent.com/112861144/232462442-eda82a0b-7865-42e3-b8cc-15f209004d56.jpeg)
 
 ![WhatsApp Image 2023-04-17 at 12 37 03](https://user-images.githubusercontent.com/112861144/232461851-a47f82b2-4b7e-46bd-84e3-d30cce8a8f62.jpeg)
-
-<img width="300" alt="Screenshot 2023-04-17 at 12 48 53" src="https://user-images.githubusercontent.com/112861555/232463188-5a7ca3f8-9466-447d-b3e0-0049964005a2.png">
 
