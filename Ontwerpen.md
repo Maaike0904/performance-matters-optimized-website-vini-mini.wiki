@@ -1,1 +1,9 @@
 https://miro.com/app/board/uXjVMSJ0hkY=/
+
+### Schetsen🎨
+
+<img width="515" alt="Screenshot 2023-04-24 at 10 51 22" src="https://user-images.githubusercontent.com/112861555/233947315-69d8009a-443f-4e6d-8f15-ebbcd81da9c8.png">
+
+<img width="515" alt="Screenshot 2023-04-24 at 10 51 14" src="https://user-images.githubusercontent.com/112861555/233947285-946285f7-4d23-4070-8476-57767baac246.png">
+
+### Figma🎨
