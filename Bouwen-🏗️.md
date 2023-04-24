@@ -3,3 +3,9 @@ We hebben de ['Hello world' demo](https://medium.com/@mohammedijas/hello-world-i
 1e probleem:
 App is not defined.
 <img width="848" alt="Scherm­afbeelding 2023-04-24 om 11 21 33" src="https://user-images.githubusercontent.com/112861144/233956205-c6837c2d-5719-47a6-a17b-56f877d290e5.png">
+
+Ivar heeft een [issue](https://github.com/Maaike0904/performance-matters-optimized-website/issues/1) ingeschoten om ons te helpen met dit probleem. Dit hebben we toegepast en daarna kregen we een andere error:
+<img width="728" alt="Scherm­afbeelding 2023-04-24 om 11 49 12" src="https://user-images.githubusercontent.com/112861144/233962452-5b467b1d-7ae5-43bb-830e-325b9ce31622.png">
+Dit wijst erop dat de module package nog niet goed is geinstalleerd.
+
+
