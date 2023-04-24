@@ -8,6 +8,6 @@ Ivar heeft een [issue](https://github.com/Maaike0904/performance-matters-optimiz
 <img width="728" alt="Scherm­afbeelding 2023-04-24 om 11 49 12" src="https://user-images.githubusercontent.com/112861144/233962452-5b467b1d-7ae5-43bb-830e-325b9ce31622.png">
 Dit wijst erop dat de module package nog niet goed is geinstalleerd.
 
-We zijn op internet verder gaan zoeken en we kwamen een [artikel](https://www.npmjs.com/package/express) tegen die ons goed kon helpen. We zijn `npm install express` opnieuw gaan typen in de terminal, en toen was het probleem opgelost.
+We zijn op internet verder gaan zoeken en we kwamen een [artikel](https://www.npmjs.com/package/express) tegen die ons goed kon helpen. We zijn `npm install express` opnieuw gaan typen in de terminal, toen was het probleem opgelost en konden we met `npm start` de port openen..
 
 
