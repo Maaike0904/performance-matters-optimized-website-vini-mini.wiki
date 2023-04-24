@@ -17,6 +17,6 @@ Fouad had ook nog een goede [issue](https://github.com/Maaike0904/performance-ma
 
 ## Pagina's
 We hebben een **views map** aangemaakt met daarin een _index.ejs_ bestand en een **partials map**. In deze partials map zit een _foot.ejs_ (voor de footer) en een _head.ejs_ (voor de header).
-<img width="168" alt="Scherm­afbeelding 2023-04-24 om 12 06 56" src="https://user-images.githubusercontent.com/112861144/233966412-d92f7538-85c9-40c3-bc28-7b0a054edb31.png">
+<br><img width="168" alt="Scherm­afbeelding 2023-04-24 om 12 06 56" src="https://user-images.githubusercontent.com/112861144/233966412-d92f7538-85c9-40c3-bc28-7b0a054edb31.png">
 
 
