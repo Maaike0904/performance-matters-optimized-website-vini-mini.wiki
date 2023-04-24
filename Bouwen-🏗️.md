@@ -1,13 +1,16 @@
-## Document opzetten
+# 𝔻𝕠𝕔𝕦𝕞𝕖𝕟𝕥 𝕠𝕡𝕫𝕖𝕥𝕥𝕖𝕟
 
 We hebben de ['Hello world' demo](https://medium.com/@mohammedijas/hello-world-in-node-js-b333275ddc89) uit de readme van sprint 7 (connect-your-tribe-profile-card) gebruikt om ons bestand opnieuw op te zetten met Node. 
 
 We kwamen ons eerste probleem tegen:
 App is not defined.
+
 <img width="848" alt="Scherm­afbeelding 2023-04-24 om 11 21 33" src="https://user-images.githubusercontent.com/112861144/233956205-c6837c2d-5719-47a6-a17b-56f877d290e5.png">
 
 Ivar heeft een [issue](https://github.com/Maaike0904/performance-matters-optimized-website/issues/1) ingeschoten om ons te helpen met dit probleem. Dit hebben we toegepast en daarna kregen we een andere error:
+
 <img width="728" alt="Scherm­afbeelding 2023-04-24 om 11 49 12" src="https://user-images.githubusercontent.com/112861144/233962452-5b467b1d-7ae5-43bb-830e-325b9ce31622.png">
+
 Dit wijst erop dat de module package nog niet goed is geinstalleerd.
 
 
@@ -15,8 +18,9 @@ We zijn op internet verder gaan zoeken en we kwamen een [artikel](https://www.np
 
 Fouad had ook nog een goede [issue](https://github.com/Maaike0904/performance-matters-optimized-website/issues/2) voor ons probleem. Dit hebben we toegepast ("main": "app.js" veranderen naar "main": "index.js").
 
-## Pagina's
+### ℙ𝕒𝕘𝕚𝕟𝕒'𝕤📑
 We hebben een **views map** aangemaakt met daarin een _index.ejs_ bestand en een **partials map**. In deze partials map zit een _foot.ejs_ (voor de footer) en een _head.ejs_ (voor de header).
+
 <br><img width="168" alt="Scherm­afbeelding 2023-04-24 om 12 06 56" src="https://user-images.githubusercontent.com/112861144/233966412-d92f7538-85c9-40c3-bc28-7b0a054edb31.png">
 
 
