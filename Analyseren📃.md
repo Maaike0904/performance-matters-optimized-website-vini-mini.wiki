@@ -26,5 +26,5 @@ Na de presentatie hebben we de instructies samen gelezen en alle belangrijke inf
 
 <img width="500" alt="" src="https://user-images.githubusercontent.com/112861144/232462442-eda82a0b-7865-42e3-b8cc-15f209004d56.jpeg">
 
-<img width="500" alt="" src="https://user-images.githubusercontent.com/112861144/232461851-a47f82b2-4b7e-46bd-84e3-d30cce8a8f62.jpeg">
+
 
