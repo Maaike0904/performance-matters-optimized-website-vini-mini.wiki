@@ -2,7 +2,7 @@
 
 Tot nu toe hebben we voornamelijk alleen gewerkt aan server-side code, API's en client-side scripting. In sprint 10 gaan we samen in teams werken zodat we taken kunnen verdelen en grote(re) opdrachten in minder tijd kunnen realiseren. Maaike en ik hebben besloten om samen in één repository te werken voor onze opdrachtgever Vini Mini. 
 
-Onze User stories:
+**Onze User stories:**
 * [ #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven](https://github.com/fdnd-agency/vini-mini/issues/12)
 * [ #20 Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen.](https://github.com/fdnd-agency/vini-mini/issues/20)
 * [ #3 Als ouder wil ik een vragenlijst kunnen invullen, om advies te krijgen over welke product en stappenplan mijn kind kan volgen](https://github.com/fdnd-agency/vini-mini/issues/3)
