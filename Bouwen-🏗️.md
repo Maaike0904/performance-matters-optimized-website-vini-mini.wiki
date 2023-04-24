@@ -1,4 +1,6 @@
-# 𝔻𝕠𝕔𝕦𝕞𝕖𝕟𝕥 𝕠𝕡𝕫𝕖𝕥𝕥𝕖𝕟
+# 𝔹𝕠𝕦𝕨𝕖𝕟
+
+### 𝔻𝕠𝕔𝕦𝕞𝕖𝕟𝕥 𝕠𝕡𝕫𝕖𝕥𝕥𝕖𝕟🔌
 
 We hebben de ['Hello world' demo](https://medium.com/@mohammedijas/hello-world-in-node-js-b333275ddc89) uit de readme van sprint 7 (connect-your-tribe-profile-card) gebruikt om ons bestand opnieuw op te zetten met Node. 
 
