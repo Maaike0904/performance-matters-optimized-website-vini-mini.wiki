@@ -7,10 +7,16 @@ Onze User stories:
 * [ #20 Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen.](https://github.com/fdnd-agency/vini-mini/issues/20)
 * [ #3 Als ouder wil ik een vragenlijst kunnen invullen, om advies te krijgen over welke product en stappenplan mijn kind kan volgen](https://github.com/fdnd-agency/vini-mini/issues/3)
 
-
+De opdracht is om aan één (of meer) userstory in één repository werken met een teamgenoot. Alle Vini Mini user stories zijn bijna het zelfde (kleine deel van een andere userstory) en wij hebben bijna alle userstories al gemaakt behalve user story #3. Onze focus user story van sprint 10 is user story #3.
 
 <img width="400" alt="Screenshot 2023-04-17 at 12 48 53" src="https://user-images.githubusercontent.com/112861555/232463188-5a7ca3f8-9466-447d-b3e0-0049964005a2.png">
 
+
+***
+
+### 𝔹𝕖𝕤𝕡𝕣𝕖𝕜𝕚𝕟𝕘🗣️
+
+Na de presentatie hebben we de instructies samen gelezen en alle belangrijke informatie opgeschreven.
 
 ![WhatsApp Image 2023-04-17 at 12 37 02 ](https://user-images.githubusercontent.com/112861144/232462114-a28bf505-bcc0-4768-9ac1-767794498b6e.jpeg)
 
