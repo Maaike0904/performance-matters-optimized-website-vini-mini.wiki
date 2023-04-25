@@ -1,1 +1,5 @@
-Welcome to the performance-matters-optimized-website wiki!
+* [Analyseren 📃](https://github.com/Maaike0904/performance-matters-optimized-website/wiki/Analyseren%F0%9F%93%83)
+* [Ontwerpen 📌](https://github.com/Maaike0904/performance-matters-optimized-website/wiki/Ontwerpen%F0%9F%93%8C)
+* [Bouwen 🏗️](https://github.com/Maaike0904/performance-matters-optimized-website/wiki/Bouwen-%F0%9F%8F%97%EF%B8%8F)
+* [Integreren 📱](https://github.com/Maaike0904/performance-matters-optimized-website/wiki/Integreren%F0%9F%93%B2)
+* [Testen 🧪](https://github.com/Maaike0904/performance-matters-optimized-website/wiki/Testen%F0%9F%A7%AA)
