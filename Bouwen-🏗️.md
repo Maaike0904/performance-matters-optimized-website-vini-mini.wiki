@@ -25,6 +25,8 @@ We hebben een **views map** aangemaakt met daarin een _index.ejs_ bestand en een
 
 <br><img width="168" alt="Scherm­afbeelding 2023-04-24 om 12 06 56" src="https://user-images.githubusercontent.com/112861144/233966412-d92f7538-85c9-40c3-bc28-7b0a054edb31.png">
 
+### 26-04-2023
+
 We hebben geprobeerd om een responsive menu te maken door het kijken van YouTube tutorials, maar dit lukte niet goed. We hadden te veel dingen geprobeerd. Het werd uiteindelijk te onoverzichtelijk, dus hebben we een hoop weggegooid (bekijk deze [commit](https://github.com/Maaike0904/performance-matters-optimized-website/commit/a611257bb5430c4555ed55fbb5e79f2e811952e9))
 
 
