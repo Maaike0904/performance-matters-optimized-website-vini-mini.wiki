@@ -23,5 +23,7 @@ Ook hebben we breakdownschetsen gemaakt van de Ingelogd en Uitgelogd paginas.
 <img width="500" alt="Screenshot 2023-04-26 at 20 33 22" src="https://user-images.githubusercontent.com/112861555/234670346-7694f7c5-7183-4f66-b9e4-61693dc6f635.png">
 
 
+***
+
 ### 𝕋𝕖𝕒𝕞 𝕔𝕒𝕟𝕧𝕒𝕤🫂
 we hebben een team canvas gemaakt met onze individuele rollen, taken en persoonlijke ervaringen: https://miro.com/app/board/uXjVMSJ0hkY=/
