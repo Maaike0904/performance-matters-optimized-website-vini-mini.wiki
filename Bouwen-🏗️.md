@@ -25,4 +25,6 @@ We hebben een **views map** aangemaakt met daarin een _index.ejs_ bestand en een
 
 <br><img width="168" alt="Scherm­afbeelding 2023-04-24 om 12 06 56" src="https://user-images.githubusercontent.com/112861144/233966412-d92f7538-85c9-40c3-bc28-7b0a054edb31.png">
 
+We hebben geprobeerd om een responsive menu te maken door het kijken van YouTube tutorials, maar dit lukte niet goed. We hadden te veel dingen geprobeerd. Het werd uiteindelijk te onoverzichtelijk, dus hebben we een hoop weggegooid (bekijk deze [commit]())
+
 
