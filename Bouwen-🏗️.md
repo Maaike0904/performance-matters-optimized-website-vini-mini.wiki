@@ -25,8 +25,17 @@ We hebben een **views map** aangemaakt met daarin een _index.ejs_ bestand en een
 
 <br><img width="168" alt="Scherm­afbeelding 2023-04-24 om 12 06 56" src="https://user-images.githubusercontent.com/112861144/233966412-d92f7538-85c9-40c3-bc28-7b0a054edb31.png">
 
-### 26-04-2023
+### 𝔹𝕠𝕦𝕨 𝕡𝕣𝕠𝕔𝕖𝕤𝕤🧱
+
+`𝟚𝟞-𝟘𝟜-𝟚𝟘𝟚𝟛`
 
 We hebben geprobeerd om een responsive menu te maken door het kijken van YouTube tutorials, maar dit lukte niet goed. We hadden te veel dingen geprobeerd. Het werd uiteindelijk te onoverzichtelijk, dus hebben we een hoop weggegooid (bekijk deze [commit](https://github.com/Maaike0904/performance-matters-optimized-website/commit/a611257bb5430c4555ed55fbb5e79f2e811952e9))
+
+Uiteindelijk zijn we veel verder gekomen en hebben we ons menu en footer responsive gemaakt. We hebben ook andere informatie op onze homepagina geplaatst. Ons volgende probleem is echter dat ons dropdownmenu buiten beeld staat.
+
+https://github.com/Maaike0904/performance-matters-optimized-website/blob/main/public/style.css#L76-L125
+
+<img width="400" alt="Screenshot 2023-04-26 at 15 28 37" src="https://user-images.githubusercontent.com/112861555/234675981-f3e79def-464c-47fa-8814-1bee170a88c5.png">
+
 
 
