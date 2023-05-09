@@ -37,15 +37,17 @@ https://github.com/Maaike0904/performance-matters-optimized-website/blob/main/pu
 
 <img width="400" alt="Screenshot 2023-04-26 at 15 28 37" src="https://user-images.githubusercontent.com/112861555/234675981-f3e79def-464c-47fa-8814-1bee170a88c5.png">
 
-### Header structuur 🔢 
-We hebben 2 headers. De gewone header is gevuld met de informatie die iedereen kan zien, en in head-ingelogd zijn meer persoonlijke dingen te vinden zoals de kalender, en de producten speciaal aangepast voor de mini en zijn dus pas te zien als je bent ingelogd op je account. 
+### ℍ𝕖𝕒𝕕𝕖𝕣 𝕤𝕥𝕣𝕦𝕔𝕥𝕦𝕦𝕣 🔢 
+
+We hebben 2 headers. De gewone header is gevuld met de informatie die iedereen kan zien, en in head-ingelogd zijn meer persoonlijke dingen te vinden zoals de kalender, en de producten speciaal aangepast voor de mini en zijn dus pas te zien als je bent ingelogd op je account.
+ 
 <img width="187" alt="Scherm­afbeelding 2023-05-09 om 16 46 43" src="https://github.com/Maaike0904/performance-matters-optimized-website/assets/112861144/08cda0ce-69e0-48d5-8721-dea8988ec7e9">
 
 <br><img width="1289" alt="Scherm­afbeelding 2023-05-09 om 16 47 14" src="https://github.com/Maaike0904/performance-matters-optimized-website/assets/112861144/1455a3a8-1998-4cd7-a97b-0c42871d077f">
-<br>_Head_
+<br> _Head_
 
 <br><img width="1283" alt="Scherm­afbeelding 2023-05-09 om 16 47 37" src="https://github.com/Maaike0904/performance-matters-optimized-website/assets/112861144/f5d0b1ad-7aec-470c-9ac0-98f1d7486183">
-<br>_Head ingelogd_
+<br> _Head ingelogd_
 
 
 
