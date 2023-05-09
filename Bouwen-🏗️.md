@@ -44,8 +44,8 @@ We hebben 2 headers. De gewone header is gevuld met de informatie die iedereen k
 <br><img width="1289" alt="Scherm­afbeelding 2023-05-09 om 16 47 14" src="https://github.com/Maaike0904/performance-matters-optimized-website/assets/112861144/1455a3a8-1998-4cd7-a97b-0c42871d077f">
 <br>_Head_
 
-<img width="1283" alt="Scherm­afbeelding 2023-05-09 om 16 47 37" src="https://github.com/Maaike0904/performance-matters-optimized-website/assets/112861144/f5d0b1ad-7aec-470c-9ac0-98f1d7486183">
-<br>_Head-ingelogd_
+<br><img width="1283" alt="Scherm­afbeelding 2023-05-09 om 16 47 37" src="https://github.com/Maaike0904/performance-matters-optimized-website/assets/112861144/f5d0b1ad-7aec-470c-9ac0-98f1d7486183">
+<br>_Head ingelogd_
 
 
 
