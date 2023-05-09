@@ -37,7 +37,7 @@ https://github.com/Maaike0904/performance-matters-optimized-website/blob/main/pu
 
 <img width="400" alt="Screenshot 2023-04-26 at 15 28 37" src="https://user-images.githubusercontent.com/112861555/234675981-f3e79def-464c-47fa-8814-1bee170a88c5.png">
 
-### Header structuur
+### Header structuur 🔢 
 We hebben 2 headers. De gewone header is gevuld met de informatie die iedereen kan zien, en in head-ingelogd zijn meer persoonlijke dingen te vinden zoals de kalender, en de producten speciaal aangepast voor de mini en zijn dus pas te zien als je bent ingelogd op je account. 
 <img width="187" alt="Scherm­afbeelding 2023-05-09 om 16 46 43" src="https://github.com/Maaike0904/performance-matters-optimized-website/assets/112861144/08cda0ce-69e0-48d5-8721-dea8988ec7e9">
 
