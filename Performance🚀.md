@@ -1,7 +1,7 @@
 # Performance audit
 
 
-# Checklist
+# Performance checklist
 ## Lazy load
 
 ## Load images progressively
