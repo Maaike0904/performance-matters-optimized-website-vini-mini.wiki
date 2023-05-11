@@ -26,10 +26,12 @@
 
 ## Largest Contentful Paint (LCP)
 ### Mobiel
-
+<img width="184" alt="Scherm­afbeelding 2023-05-11 om 23 25 23" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/b7a444b2-af04-4c7f-80cf-d8c0835a4bf2">
+<br><img width="881" alt="Scherm­afbeelding 2023-05-11 om 23 24 17" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/d612a47c-8cbd-45ec-b59a-48e4419001e2">
 
 ### Desktop
-
+<img width="183" alt="Scherm­afbeelding 2023-05-11 om 23 25 31" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/334442c6-503b-407b-af4e-6382006f108c">
+<br><img width="882" alt="Scherm­afbeelding 2023-05-11 om 23 24 35" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/946b4999-9f20-4b95-a9e8-9fb401ea08a3">
 
 # Performance checklist
 ## Lazy load
