@@ -10,6 +10,27 @@
 * [PageSpeed op mobiel](https://pagespeed.web.dev/analysis/https-impossible-fawn-gear-cyclic-app/zvf6cv2fqz?hl=nl&form_factor=mobile)
 * [Pagespeed desktop](https://pagespeed.web.dev/analysis/https-impossible-fawn-gear-cyclic-app/zvf6cv2fqz?hl=nl&form_factor=desktop)
 
+## Aanbevelingen 
+### Mobiel
+<img width="993" alt="Scherm­afbeelding 2023-05-11 om 23 11 44" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/9d25deea-a3fc-4ccb-ad8f-a1abf2cae8d9">
+
+### Desktop
+<img width="990" alt="Scherm­afbeelding 2023-05-11 om 23 12 46" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/577c69b6-9b2b-4a8f-bc96-a113020689c9">
+
+## Diagnostische gegevens
+### Mobiel
+<img width="986" alt="Scherm­afbeelding 2023-05-11 om 23 14 49" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/17a1b85b-c090-49cc-a28e-d4b4a96034b2">
+
+### Desktop
+<img width="982" alt="Scherm­afbeelding 2023-05-11 om 23 15 01" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/625c8f2a-1c81-4021-9939-71fd2098be27">
+
+## Largest Contentful Paint (LCP)
+### Mobiel
+
+
+### Desktop
+
+
 # Performance checklist
 ## Lazy load
 
