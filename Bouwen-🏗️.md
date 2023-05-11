@@ -49,6 +49,13 @@ We hebben 2 headers. De gewone header is gevuld met de informatie die iedereen k
 <br><img width="1283" alt="Scherm­afbeelding 2023-05-09 om 16 47 37" src="https://github.com/Maaike0904/performance-matters-optimized-website/assets/112861144/f5d0b1ad-7aec-470c-9ac0-98f1d7486183">
 <br> _Head ingelogd_
 
+### 𝕋𝕖𝕤𝕥 𝕓𝕠𝕦𝕨𝕖𝕟 🪚
 
+Bij het bouwen van de test was het idee om een leuke manier te vinden waar je kan zien hoever je bent en hoelang je nog moet. Deze leuke idee heb ik van codepen gekregen.
 
+<img width="400" alt="Screenshot 2023-05-11 at 23 04 24" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/f68a5e6b-b879-411a-849a-fc260367fcc7">
+
+Hier had ik een aparte Script moeten maken ("animatie.js").
+
+<img width="400" alt="Screenshot 2023-05-11 at 23 07 04" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/96da52a1-c362-4fa3-9dba-8faa3741be07">
 
