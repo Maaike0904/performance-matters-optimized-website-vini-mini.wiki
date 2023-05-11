@@ -7,6 +7,8 @@
 <img width="985" alt="Scherm­afbeelding 2023-05-11 om 22 52 17" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/3114c754-7de3-4db6-bd77-cfd632c414e4">
 <br>Dit zijn de resultaten van de PageSpeed op de [desktop](https://pagespeed.web.dev/analysis/https-impossible-fawn-gear-cyclic-app/zvf6cv2fqz?hl=nl&form_factor=desktop) voordat we aan de performance hebben gewerkt. Dit is wel iets beter dan op mobiel. Er zijn nog steeds veel punten op de desktop waar we op kunnen verbeteren.
 
+[Pagespeed desktop](https://pagespeed.web.dev/analysis/https-impossible-fawn-gear-cyclic-app/zvf6cv2fqz?hl=nl&form_factor=desktop)
+
 
 # Performance checklist
 ## Lazy load
