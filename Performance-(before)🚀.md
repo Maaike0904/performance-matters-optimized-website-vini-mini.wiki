@@ -1,4 +1,4 @@
-# Performance audit (before)
+# ℙ𝕖𝕣𝕗𝕠𝕣𝕞𝕒𝕟𝕔𝕖 𝕒𝕦𝕕𝕚𝕥 (𝕓𝕖𝕗𝕠𝕣𝕖)
 <img width="1003" alt="Scherm­afbeelding 2023-05-11 om 22 49 20" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/b34cbf0b-2aa2-4062-bc68-cc4b2daedbff">
 <img width="988" alt="Scherm­afbeelding 2023-05-11 om 22 49 59" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/717ea28a-1664-48f4-a9b7-ebc342b9b8a0">
 <br>Dit zijn de resultaten van de PageSpeed op mobiel voordat we aan de performance hebben gewerkt. Er zijn nog veel punten op de mobiele versie waar we op kunnen verbeteren.
