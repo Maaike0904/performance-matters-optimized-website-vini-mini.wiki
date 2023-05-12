@@ -42,7 +42,9 @@ Tips en tops voor ons zelf
 
 <img width="658" alt="Screenshot 2023-05-12 at 10 34 45" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/a3e5540b-d54c-48f8-ba3b-d81a55da8994">
 
-## ℝ𝕖𝕥𝕣𝕠𝕤𝕡𝕖𝕔𝕥 - 𝕂𝕒𝕞𝕡𝕧𝕦𝕦𝕣𝕤𝕖𝕤𝕤𝕚𝕖: resultaat
-### Perfomance technieken
+## ℝ𝕖𝕥𝕣𝕠𝕤𝕡𝕖𝕔𝕥 - 𝕂𝕒𝕞𝕡𝕧𝕦𝕦𝕣𝕤𝕖𝕤𝕤𝕚𝕖: 𝕣𝕖𝕤𝕦𝕝𝕥𝕒𝕒𝕥🔖
+
+#### Perfomance technieken
+
 We hebben lazy load toegepast op de website. Dit heeft invloed gehad op de afbeeldingen. Zo komen de afbeeldingen alleen in beeld als je daar bezig bent met scrollen. 
 <br>We zijn erg blij met het eindresultaat. We hebben realistische doelen gesteld, maar ons wel erg uitgedaagd met wat we allemaal wilden doen. We hebben ook goed gebruik gemaakt van het [project board](https://github.com/users/Maaike0904/projects/2). Hierin konden we goed zien en bijhouden wat er nog gedaan moest worden. 
