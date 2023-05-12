@@ -75,3 +75,11 @@ Dit hebben we veranderd in placeholders.
 <img width="416" alt="Scherm­afbeelding 2023-05-12 om 11 12 59" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/120da5e5-4f71-4ba8-9b1a-8e9a6af1a2f4">
 
 We hebben een grid op de homepage gezet om zo 2 kolommen te maken. We hebben het stuk van bijvoorbeeld "Welk product past bij mijn mini?" met de tekst eronder en de buttons samen in een div gezet, zodat dit wel bij elkaar blijft. Dat stuk samen met de foto ernaast is samen in een andere div gezet, zodat dit wel bij elkaar blijft. Zo is de rest van de pagina ook opgebouwd.
+
+## Paarse menu
+<img width="500" alt="Scherm­afbeelding 2023-05-12 om 11 17 49" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/3c279101-fcfa-47dc-ba19-6c01d471e3d7">
+
+<img width="500" alt="Scherm­afbeelding 2023-05-12 om 11 16 03" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/d4c81663-4076-436b-a449-beec966bd78c">
+<img width="365" alt="Scherm­afbeelding 2023-05-12 om 11 19 26" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/c7bd07f4-31ba-4f41-9b45-92f5407bdb1e">
+
+De links in het menu werden paars. Dit kwam omdat we de <a> geen kleur hadden gegeven. 
