@@ -70,3 +70,5 @@ Dit hebben we veranderd in placeholders.
 <img width="400" alt="Screenshot 2023-05-12 at 11 07 13" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/cf719cbc-465a-47dd-a204-c25772b06451">
 
 ### 𝕀𝕟𝕕𝕖𝕩 𝕓𝕠𝕦𝕨𝕖𝕟 🪚
+<img width="400" alt="Scherm­afbeelding 2023-05-12 om 11 10 43" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/b696701d-a827-4c41-8d3b-1a97ca7231d5">
+<img width="400" alt="Scherm­afbeelding 2023-05-12 om 11 11 53" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/1dd2a9ca-d6d2-4678-b552-3c0034d3a7c7">
