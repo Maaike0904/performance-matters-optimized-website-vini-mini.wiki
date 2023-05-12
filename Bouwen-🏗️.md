@@ -72,3 +72,6 @@ Dit hebben we veranderd in placeholders.
 ### 𝕀𝕟𝕕𝕖𝕩 𝕓𝕠𝕦𝕨𝕖𝕟 🪚
 <img width="400" alt="Scherm­afbeelding 2023-05-12 om 11 10 43" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/b696701d-a827-4c41-8d3b-1a97ca7231d5">
 <img width="400" alt="Scherm­afbeelding 2023-05-12 om 11 11 53" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/1dd2a9ca-d6d2-4678-b552-3c0034d3a7c7">
+<img width="416" alt="Scherm­afbeelding 2023-05-12 om 11 12 59" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861144/120da5e5-4f71-4ba8-9b1a-8e9a6af1a2f4">
+
+We hebben een grid op de homepage gezet om zo 2 kolommen te maken. We hebben het stuk van bijvoorbeeld "Welk product past bij mijn mini?" met de tekst eronder en de buttons samen in een div gezet, zodat dit wel bij elkaar blijft. Dat stuk samen met de foto ernaast is samen in een andere div gezet, zodat dit wel bij elkaar blijft. Zo is de rest van de pagina ook opgebouwd.
