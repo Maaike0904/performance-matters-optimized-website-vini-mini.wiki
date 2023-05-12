@@ -59,3 +59,9 @@ Hier had ik een aparte Script moeten maken ("animatie.js").
 
 <img width="400" alt="Screenshot 2023-05-11 at 23 07 04" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/96da52a1-c362-4fa3-9dba-8faa3741be07">
 
+### 𝕀𝕟𝕝𝕠𝕘 𝕓𝕠𝕦𝕨𝕖𝕟 🪚
+
+<img width="400" alt="Screenshot 2023-05-09 at 21 49 10" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/ec0456c1-5e71-4f81-b67c-d8d7ec3fd3a9">
+
+
+
