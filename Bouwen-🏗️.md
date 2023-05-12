@@ -61,7 +61,12 @@ Hier had ik een aparte Script moeten maken ("animatie.js").
 
 ### 𝕀𝕟𝕝𝕠𝕘 𝕓𝕠𝕦𝕨𝕖𝕟 🪚
 
+Gebruikersnaam en wachtwoord waren eerts labels.
+
 <img width="400" alt="Screenshot 2023-05-09 at 21 49 10" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/ec0456c1-5e71-4f81-b67c-d8d7ec3fd3a9">
 
+Dit hebben we veranderd in placeholders.
+
+<img width="400" alt="Screenshot 2023-05-12 at 11 07 13" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/cf719cbc-465a-47dd-a204-c25772b06451">
 
 
