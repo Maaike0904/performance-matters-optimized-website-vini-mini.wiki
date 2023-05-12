@@ -11,3 +11,33 @@
 <br>
 
 De website presteert goed op de Lighthouse test. We hebben een score van 95%. We hebben een issue op het gebied van contrast met de groene kleur op de witte achtergrond. Hier kunnen we niet veel aan doen. We hebben al aan de opdrachtgever uitgelegd dat de groene en witte achtergrond kleur niet genoeg contrast bevatten. Dit ligt dus verder in de handen van de opdrachtgevers of zij dit willen oppakken of het zo gaan laten. Wij hebben de huisstijl kleur gebruikt, zoals er ook word verwacht.
+
+## ℝ𝕖𝕥𝕣𝕠𝕤𝕡𝕖𝕔𝕥 - 𝕂𝕒𝕞𝕡𝕧𝕦𝕦𝕣𝕤𝕖𝕤𝕤𝕚𝕖: 𝕤𝕒𝕞𝕖𝕟𝕨𝕖𝕣𝕜𝕖𝕟🫂
+
+#### Ronde 1:
+
+**Begin met een open ronde: ga iedereen langs en bespreek hoe je de samenwerking hebt ervaren.**
+
+Maaike:
+
+Marwa: Ik vind dat ons team goed samenwerkte omdat onze communicatie goed verliep. We communiceerden zowel op school als via WhatsApp. Ieder van ons heeft een behoorlijke hoeveelheid werk gedaan en we hebben het beschreven op ons projectbord en teamcanvas.
+
+
+#### Ronde 2:
+
+**In de tweede ronde zoom je in op elk teamlid. Schrijf voor de ander (en jezelf) minimaal 2 tips en 2 tops op.**
+
+Tips en tops voor elkaar
+
+<img width="658" alt="Screenshot 2023-05-12 at 10 32 36" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/f14a4324-dd43-4333-a008-0c46eb997644">
+
+Tips en tops voor ons zelf
+
+<img width="658" alt="Screenshot 2023-05-12 at 10 41 01" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/d79abdc8-e4fc-4a69-9d9c-c2092778968b">
+
+
+#### Ronde 3:
+
+**Bespreek met elkaar de tips en tops.**
+
+<img width="658" alt="Screenshot 2023-05-12 at 10 34 45" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/a3e5540b-d54c-48f8-ba3b-d81a55da8994">
