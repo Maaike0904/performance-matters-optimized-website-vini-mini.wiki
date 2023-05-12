@@ -18,7 +18,7 @@ De website presteert goed op de Lighthouse test. We hebben een score van 95%. We
 
 **Begin met een open ronde: ga iedereen langs en bespreek hoe je de samenwerking hebt ervaren.**
 
-Maaike:
+Maaike: De samenwerking ging erg goed. We hebben goed gecommuniceerd op WhatsApp als we bezig waren met een bepaalde pagina. Hierdoor hadden we geen Merch conflicts. Ondanks dat we fysiek niet veel samen hebben gewerkt, hebben we veel af gekregen. Doordat we onze visie goed hadden besproken op het begin wisten we allebei goed wat er moest gebeuren. Als er iets niet lukte hebben we elkaar goed gevraagd om hulp en elkaar geholpen. 
 
 Marwa: Ik vind dat ons team goed samenwerkte omdat onze communicatie goed verliep. We communiceerden zowel op school als via WhatsApp. Ieder van ons heeft een behoorlijke hoeveelheid werk gedaan en we hebben het beschreven op ons projectbord en teamcanvas.
 
