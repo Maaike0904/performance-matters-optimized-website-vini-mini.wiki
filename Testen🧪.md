@@ -46,5 +46,5 @@ Tips en tops voor ons zelf
 
 #### Perfomance technieken
 
-We hebben lazy load toegepast op de website. Dit heeft invloed gehad op de afbeeldingen. Zo komen de afbeeldingen alleen in beeld als je daar bezig bent met scrollen. 
+We hebben lazy load proberen toe te gepast op ons website. Dit heeft invloed gehad op de afbeeldingen. Zo komen de afbeeldingen alleen in beeld als je daar bezig bent met scrollen. Dit is ons niet helemaal gelukt en is een leerdoen voor volgende sprint.
 <br>We zijn erg blij met het eindresultaat. We hebben realistische doelen gesteld, maar ons wel erg uitgedaagd met wat we allemaal wilden doen. We hebben ook goed gebruik gemaakt van het [project board](https://github.com/users/Maaike0904/projects/2). Hierin konden we goed zien en bijhouden wat er nog gedaan moest worden. 
