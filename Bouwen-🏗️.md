@@ -31,7 +31,7 @@ We hebben een **views map** aangemaakt met daarin een _index.ejs_ bestand en een
 
 We hebben geprobeerd om een responsive menu te maken door het kijken van YouTube tutorials, maar dit lukte niet goed. We hadden te veel dingen geprobeerd. Het werd uiteindelijk te onoverzichtelijk, dus hebben we een hoop weggegooid (bekijk deze [commit](https://github.com/Maaike0904/performance-matters-optimized-website/commit/a611257bb5430c4555ed55fbb5e79f2e811952e9))
 
-Uiteindelijk zijn we veel verder gekomen en hebben we ons menu en footer responsive gemaakt. We hebben ook andere informatie op onze homepagina geplaatst. Ons volgende probleem is echter dat ons dropdownmenu buiten beeld staat.
+Uiteindelijk had Maaike een andere idee om onze menu te maken en toen was het gelukt om ons menu te bouwen en responsive te maken. We hebben ook andere informatie op onze homepagina geplaatst. Ons volgende probleem is echter dat ons dropdownmenu buiten beeld staat.
 
 https://github.com/Maaike0904/performance-matters-optimized-website/blob/main/public/style.css#L76-L125
 
