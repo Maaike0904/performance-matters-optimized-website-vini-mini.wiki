@@ -51,7 +51,7 @@ We hebben 2 headers. De gewone header is gevuld met de informatie die iedereen k
 
 ### 𝕋𝕖𝕤𝕥 𝕓𝕠𝕦𝕨𝕖𝕟 🪚
 
-Bij het bouwen van de test was het idee om een leuke manier te vinden waar je kan zien hoever je bent en hoelang je nog moet. Deze leuke idee heb ik van codepen gekregen.
+Bij het bouwen van de test was het idee om een leuke manier te vinden waar je kan zien hoever je bent en hoelang je nog moet. Deze leuke idee heb ik van codepen gekregen. Ik zat hier vast wanneer ik een stuk javascript moest inplementeren en hier had Maaike en Justus mij geholpen.
 
 <img width="400" alt="Screenshot 2023-05-11 at 23 04 24" src="https://github.com/Maaike0904/performance-matters-optimized-website-vini-mini/assets/112861555/f68a5e6b-b879-411a-849a-fc260367fcc7">
 
